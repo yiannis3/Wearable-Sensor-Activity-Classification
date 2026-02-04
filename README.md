@@ -13,6 +13,10 @@ DeepConv-GRU achieved:
 - Offline accuracy: **97.0%** (daily activities), **89.0%** (social signals)
 - 5-fold cross-validation (average): **98.26%** (daily activities), **85.92%** (social signals)
 
+## Example classes
+- Daily activities: sitting/standing; normal walking; running; ascending/descending stairs; shuffle-walking; lying down (back/left/right/stomach); miscellaneous movement.
+- Social/respiratory signals: breathing normally; coughing; hyperventilating; other (e.g., talking/laughing/eating/singing).
+
 ## Repository layout
 - `src/` core code (data loading, model definitions, utilities)
 - `scripts/` training/evaluation and TFLite export helpers
